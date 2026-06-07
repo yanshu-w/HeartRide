@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSHealthShareUsageDescription</key>
+	<string>需要读取您的心率数据以实时同步并广播到连接的骑行码表</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>需要将您的骑行路线、卡路里和心率保存为完整的体能训练记录到苹果健康数据库中</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>location</string>
+		<string>workout-processing</string>
+	</array>
+</dict>
+</plist>

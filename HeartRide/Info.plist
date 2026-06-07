@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSHealthShareUsageDescription</key>
+	<string>需要读取心率数据以同步到码表</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>需要保存完整的骑行运动记录到苹果健康</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>需要使用蓝牙向码表广播心率</string>
+	<key>NSBluetoothPeripheralUsageDescription</key>
+	<string>需要使用蓝牙向码表广播心率</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>需要获取您的位置信息，以确保手机在黑屏和后台状态下依然能够稳定接收手表的实时心率，并保持与码表的蓝牙连接不中断。</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>bluetooth-peripheral</string>
+		<string>location</string>
+	</array>
+</dict>
+</plist>

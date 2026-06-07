@@ -39,9 +39,22 @@
 		358D77C22FD3F4B500B2864F /* HeartRide Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "HeartRide Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		358D77DF2FD3FA6300B2864F /* Exceptions for "HeartRide" folder in "HeartRide" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 358D77B42FD3F4B400B2864F /* HeartRide */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		358D77B72FD3F4B400B2864F /* HeartRide */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				358D77DF2FD3FA6300B2864F /* Exceptions for "HeartRide" folder in "HeartRide" target */,
+			);
 			path = HeartRide;
 			sourceTree = "<group>";
 		};
@@ -337,11 +350,17 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "HeartRide Watch App/HeartRide Watch App.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MV8LHUC985;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "HeartRide-Watch-App-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = HeartRide;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "需要读取您的心率数据以实时同步并广播到连接的骑行码表";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "需要将您的骑行路线、卡路里和心率保存为完整的体能训练记录到苹果健康数据库中";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "需要获取位置信息以记录骑行轨迹";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.yanshuw.HeartRide;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -360,7 +379,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 4;
-				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+				WATCHOS_DEPLOYMENT_TARGET = 11.6;
 			};
 			name = Debug;
 		};
@@ -369,11 +388,17 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "HeartRide Watch App/HeartRide Watch App.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MV8LHUC985;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "HeartRide-Watch-App-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = HeartRide;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "需要读取您的心率数据以实时同步并广播到连接的骑行码表";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "需要将您的骑行路线、卡路里和心率保存为完整的体能训练记录到苹果健康数据库中";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "需要获取位置信息以记录骑行轨迹";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.yanshuw.HeartRide;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -393,7 +418,7 @@
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 4;
 				VALIDATE_PRODUCT = YES;
-				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+				WATCHOS_DEPLOYMENT_TARGET = 11.6;
 			};
 			name = Release;
 		};
@@ -404,15 +429,20 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MV8LHUC985;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HeartRide/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = HeartRide;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "需要使用蓝牙向码表广播心率";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "需要使用蓝牙向码表广播心率";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "需要获取位置信息以保持后台心率连接";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -438,15 +468,20 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MV8LHUC985;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HeartRide/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = HeartRide;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "需要使用蓝牙向码表广播心率";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "需要使用蓝牙向码表广播心率";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "需要获取位置信息以保持后台心率连接";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
